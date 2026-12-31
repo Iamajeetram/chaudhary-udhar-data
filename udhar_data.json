@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798714775046,
+  "lastUpdatedAt": 1798714840268,
   "customers": [
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
@@ -12,6 +12,16 @@
       "note": "",
       "createdAt": 1798714715214,
       "updatedAt": 1798714715214,
+      "isDeleted": false
+    },
+    {
+      "id": "f7b4da41-669a-41ef-8779-a69a739d7d68",
+      "name": "Pappu Ji Mistri",
+      "phone": "1111111111",
+      "address": "",
+      "note": "",
+      "createdAt": 1798714837798,
+      "updatedAt": 1798714837798,
       "isDeleted": false
     }
   ],
