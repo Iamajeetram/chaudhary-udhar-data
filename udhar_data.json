@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798718338039,
+  "lastUpdatedAt": 1798719696764,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -203,6 +203,17 @@
       "timestamp": 1798628730500,
       "dateKey": "2026-12-30",
       "updatedAt": 1798715140850,
+      "isDeleted": false
+    },
+    {
+      "id": "9f573cb9-a993-45d3-bf63-13d9c7bff9c5",
+      "customerId": "9550add3-30cc-4aff-8966-e36962e5427e",
+      "type": "UDHAR",
+      "amountPaise": 6200,
+      "description": "Gud",
+      "timestamp": 1798719687372,
+      "dateKey": "2026-12-31",
+      "updatedAt": 1798719694818,
       "isDeleted": false
     },
     {
