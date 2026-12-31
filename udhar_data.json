@@ -2,8 +2,18 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715546297,
+  "lastUpdatedAt": 1798715652293,
   "customers": [
+    {
+      "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
+      "name": "Nai Samne",
+      "phone": "5454548488",
+      "address": "",
+      "note": "",
+      "createdAt": 1798715648425,
+      "updatedAt": 1798715648425,
+      "isDeleted": false
+    },
     {
       "id": "77615768-a5b1-4333-ba6a-782ec78a31fe",
       "name": "Gopal Ji Pump",
