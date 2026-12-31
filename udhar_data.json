@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798718322903,
+  "lastUpdatedAt": 1798718338039,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -148,6 +148,17 @@
       "timestamp": 1796382710288,
       "dateKey": "2026-12-04",
       "updatedAt": 1798715543861,
+      "isDeleted": false
+    },
+    {
+      "id": "42affc07-dcf7-4e69-af3f-0873db7200db",
+      "customerId": "59cf6bc8-c10a-4a8f-82c8-d6aad19fa157",
+      "type": "UDHAR",
+      "amountPaise": 6000,
+      "description": "Shakkar 1 kg\n, Chini",
+      "timestamp": 1798718322777,
+      "dateKey": "2026-12-31",
+      "updatedAt": 1798718336020,
       "isDeleted": false
     },
     {
