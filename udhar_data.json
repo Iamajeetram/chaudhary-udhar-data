@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798722908300,
+  "lastUpdatedAt": 1798722919040,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -116,6 +116,17 @@
     }
   ],
   "transactions": [
+    {
+      "id": "01212220-058b-4c01-b119-370bf8dc786d",
+      "customerId": "826f3198-ff46-4b61-a3c3-8f2de8fe8274",
+      "type": "UDHAR",
+      "amountPaise": 1000,
+      "description": "Special baki",
+      "timestamp": 1798722908997,
+      "dateKey": "2026-12-31",
+      "updatedAt": 1798722916738,
+      "isDeleted": false
+    },
     {
       "id": "03dd3fa4-0f0c-4a84-bd22-b19d7b11ad51",
       "customerId": "e8666ee5-eac4-4906-b173-6bfb15c1999e",
