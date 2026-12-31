@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715148419,
+  "lastUpdatedAt": 1798715173110,
   "customers": [
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
@@ -22,6 +22,16 @@
       "note": "",
       "createdAt": 1798715065492,
       "updatedAt": 1798715065492,
+      "isDeleted": false
+    },
+    {
+      "id": "a05a2688-fa0f-443e-b7f4-d2323b70a461",
+      "name": "Om Bhaiya Jangid",
+      "phone": "2222233233",
+      "address": "",
+      "note": "",
+      "createdAt": 1798715171177,
+      "updatedAt": 1798715171177,
       "isDeleted": false
     },
     {
