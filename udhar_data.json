@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798714840268,
+  "lastUpdatedAt": 1798714867278,
   "customers": [
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
@@ -26,6 +26,17 @@
     }
   ],
   "transactions": [
+    {
+      "id": "36fa7521-8365-4540-a9f3-998d843c2bce",
+      "customerId": "f7b4da41-669a-41ef-8779-a69a739d7d68",
+      "type": "UDHAR",
+      "amountPaise": 16000,
+      "description": "Total purana",
+      "timestamp": 1798542040352,
+      "dateKey": "2026-12-29",
+      "updatedAt": 1798714865386,
+      "isDeleted": false
+    },
     {
       "id": "4a1ed603-e1c7-4cc9-85f6-cdf202a10aca",
       "customerId": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
