@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715898693,
+  "lastUpdatedAt": 1798718322903,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -12,6 +12,16 @@
       "note": "",
       "createdAt": 1798715648425,
       "updatedAt": 1798715648425,
+      "isDeleted": false
+    },
+    {
+      "id": "59cf6bc8-c10a-4a8f-82c8-d6aad19fa157",
+      "name": "Prkash Bhai Pappu Ji",
+      "phone": "7854878878",
+      "address": "",
+      "note": "",
+      "createdAt": 1798718321002,
+      "updatedAt": 1798718321002,
       "isDeleted": false
     },
     {
