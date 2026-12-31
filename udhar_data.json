@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715886852,
+  "lastUpdatedAt": 1798715898693,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -160,6 +160,17 @@
       "timestamp": 1798715001333,
       "dateKey": "2026-12-31",
       "updatedAt": 1798715013940,
+      "isDeleted": false
+    },
+    {
+      "id": "7da65217-eb00-4d88-a236-ef0d1b79c77c",
+      "customerId": "e263c278-dd2d-4675-a774-b04d2820f174",
+      "type": "UDHAR",
+      "amountPaise": 5000,
+      "description": "Chay cup",
+      "timestamp": 1798715886184,
+      "dateKey": "2026-12-31",
+      "updatedAt": 1798715896657,
       "isDeleted": false
     },
     {
