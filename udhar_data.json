@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798714927927,
+  "lastUpdatedAt": 1798715001757,
   "customers": [
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
@@ -56,6 +56,17 @@
       "timestamp": 1798196331174,
       "dateKey": "2026-12-25",
       "updatedAt": 1798714772904,
+      "isDeleted": false
+    },
+    {
+      "id": "ca7dadee-fbaf-4896-9bd0-294a8679509f",
+      "customerId": "df6861e1-d995-4c1c-b09a-ab314710da1c",
+      "type": "UDHAR",
+      "amountPaise": 3000,
+      "description": "2 signature (gadi me)",
+      "timestamp": 1798714946313,
+      "dateKey": "2026-12-31",
+      "updatedAt": 1798714998647,
       "isDeleted": false
     },
     {
