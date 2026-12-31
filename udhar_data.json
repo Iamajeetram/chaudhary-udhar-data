@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715652293,
+  "lastUpdatedAt": 1798715674369,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -184,6 +184,17 @@
       "timestamp": 1798714904528,
       "dateKey": "2026-12-31",
       "updatedAt": 1798714925998,
+      "isDeleted": false
+    },
+    {
+      "id": "f149afcc-52d8-44e8-850d-8bd5fc1c8f72",
+      "customerId": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
+      "type": "UDHAR",
+      "amountPaise": 5000,
+      "description": "Blade and hair colour baki",
+      "timestamp": 1796901251693,
+      "dateKey": "2026-12-10",
+      "updatedAt": 1798715672421,
       "isDeleted": false
     },
     {
