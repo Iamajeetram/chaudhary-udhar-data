@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715335319,
+  "lastUpdatedAt": 1798715546297,
   "customers": [
     {
       "id": "77615768-a5b1-4333-ba6a-782ec78a31fe",
@@ -86,6 +86,17 @@
       "timestamp": 1798542040352,
       "dateKey": "2026-12-29",
       "updatedAt": 1798714865386,
+      "isDeleted": false
+    },
+    {
+      "id": "38c1713c-dcd8-45ec-b53d-c27eafd733aa",
+      "customerId": "77615768-a5b1-4333-ba6a-782ec78a31fe",
+      "type": "UDHAR",
+      "amountPaise": 18300,
+      "description": "Purana baki",
+      "timestamp": 1796382710288,
+      "dateKey": "2026-12-04",
+      "updatedAt": 1798715543861,
       "isDeleted": false
     },
     {
