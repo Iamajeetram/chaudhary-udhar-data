@@ -2,8 +2,18 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715187037,
+  "lastUpdatedAt": 1798715312858,
   "customers": [
+    {
+      "id": "77615768-a5b1-4333-ba6a-782ec78a31fe",
+      "name": "Gopal Ji Pump",
+      "phone": "6666655656",
+      "address": "",
+      "note": "",
+      "createdAt": 1798715310358,
+      "updatedAt": 1798715310358,
+      "isDeleted": false
+    },
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
       "name": "Ganesh Bhai Jangid",
