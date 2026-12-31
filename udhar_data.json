@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715806913,
+  "lastUpdatedAt": 1798715886852,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -62,6 +62,16 @@
       "note": "",
       "createdAt": 1798714899799,
       "updatedAt": 1798714899799,
+      "isDeleted": false
+    },
+    {
+      "id": "e263c278-dd2d-4675-a774-b04d2820f174",
+      "name": "Shankar Ji Chay",
+      "phone": "7648545484",
+      "address": "",
+      "note": "",
+      "createdAt": 1798715884323,
+      "updatedAt": 1798715884323,
       "isDeleted": false
     },
     {
