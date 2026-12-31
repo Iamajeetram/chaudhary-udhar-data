@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798715674369,
+  "lastUpdatedAt": 1798715781794,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -62,6 +62,16 @@
       "note": "",
       "createdAt": 1798714899799,
       "updatedAt": 1798714899799,
+      "isDeleted": false
+    },
+    {
+      "id": "e8666ee5-eac4-4906-b173-6bfb15c1999e",
+      "name": "Master Tas Wale",
+      "phone": "6484584849",
+      "address": "",
+      "note": "",
+      "createdAt": 1798715778582,
+      "updatedAt": 1798715778582,
       "isDeleted": false
     },
     {
