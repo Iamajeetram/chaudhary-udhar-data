@@ -2,7 +2,18 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798714651202,
-  "customers": [],
+  "lastUpdatedAt": 1798714717607,
+  "customers": [
+    {
+      "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
+      "name": "Ganesh Bhai Jangid",
+      "phone": "8888888888",
+      "address": "",
+      "note": "",
+      "createdAt": 1798714715214,
+      "updatedAt": 1798714715214,
+      "isDeleted": false
+    }
+  ],
   "transactions": []
 }
