@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798719704582,
+  "lastUpdatedAt": 1798722908300,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -42,6 +42,16 @@
       "note": "",
       "createdAt": 1798714715214,
       "updatedAt": 1798714715214,
+      "isDeleted": false
+    },
+    {
+      "id": "826f3198-ff46-4b61-a3c3-8f2de8fe8274",
+      "name": "Hari Ji Rana",
+      "phone": "6464546466",
+      "address": "",
+      "note": "",
+      "createdAt": 1798722906351,
+      "updatedAt": 1798722906351,
       "isDeleted": false
     },
     {
