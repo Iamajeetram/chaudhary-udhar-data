@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798714717607,
+  "lastUpdatedAt": 1798714775046,
   "customers": [
     {
       "id": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
@@ -15,5 +15,17 @@
       "isDeleted": false
     }
   ],
-  "transactions": []
+  "transactions": [
+    {
+      "id": "4a1ed603-e1c7-4cc9-85f6-cdf202a10aca",
+      "customerId": "801c2fa7-9bc8-47c8-8251-7ef49c4b076e",
+      "type": "UDHAR",
+      "amountPaise": 6000,
+      "description": "2 special bundle",
+      "timestamp": 1798196331174,
+      "dateKey": "2026-12-25",
+      "updatedAt": 1798714772904,
+      "isDeleted": false
+    }
+  ]
 }
