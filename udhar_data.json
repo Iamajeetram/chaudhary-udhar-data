@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798790584849,
+  "lastUpdatedAt": 1798790601830,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -300,6 +300,17 @@
       "timestamp": 1798714904528,
       "dateKey": "2026-12-31",
       "updatedAt": 1798714925998,
+      "isDeleted": false
+    },
+    {
+      "id": "dc93294c-095b-48de-bdee-edef13bf952b",
+      "customerId": "71b6ad82-c6ce-4034-891e-6ec1fe55853f",
+      "type": "UDHAR",
+      "amountPaise": 3000,
+      "description": "Special Bidi",
+      "timestamp": 1798790585957,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798790599830,
       "isDeleted": false
     },
     {
