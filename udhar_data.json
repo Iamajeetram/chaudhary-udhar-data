@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798800491948,
+  "lastUpdatedAt": 1798800523428,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -177,6 +177,17 @@
       "timestamp": 1798800460387,
       "dateKey": "2027-01-01",
       "updatedAt": 1798800469779,
+      "isDeleted": false
+    },
+    {
+      "id": "235fd42b-a954-48a6-b50f-14ae30aed483",
+      "customerId": "826f3198-ff46-4b61-a3c3-8f2de8fe8274",
+      "type": "JAMA",
+      "amountPaise": 3000,
+      "description": "Special Bundle",
+      "timestamp": 1798800510728,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798800521272,
       "isDeleted": false
     },
     {
