@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798794074349,
+  "lastUpdatedAt": 1798794116360,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -212,6 +212,17 @@
       "timestamp": 1798719696364,
       "dateKey": "2026-12-31",
       "updatedAt": 1798719702598,
+      "isDeleted": false
+    },
+    {
+      "id": "6fb15fce-def5-46b0-b1c2-e33f92d805f0",
+      "customerId": "e263c278-dd2d-4675-a774-b04d2820f174",
+      "type": "UDHAR",
+      "amountPaise": 11000,
+      "description": "Chini 1 kg, 7 disposal cup",
+      "timestamp": 1798794080624,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798794112513,
       "isDeleted": false
     },
     {
