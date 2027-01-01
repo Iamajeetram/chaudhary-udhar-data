@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798805433561,
+  "lastUpdatedAt": 1798805447049,
   "customers": [
     {
       "id": "362b99f1-4075-467c-9a2c-d08efd57175d",
@@ -373,6 +373,17 @@
       "timestamp": 1798715067693,
       "dateKey": "2026-12-31",
       "updatedAt": 1798715128484,
+      "isDeleted": false
+    },
+    {
+      "id": "ba90a598-a9b9-40a5-9f0e-b97752a77f2c",
+      "customerId": "362b99f1-4075-467c-9a2c-d08efd57175d",
+      "type": "UDHAR",
+      "amountPaise": 10000,
+      "description": "Chawal 2 kg",
+      "timestamp": 1798805433647,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798805444465,
       "isDeleted": false
     },
     {
