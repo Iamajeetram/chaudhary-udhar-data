@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798800471721,
+  "lastUpdatedAt": 1798800491948,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -386,6 +386,17 @@
       "timestamp": 1798790585957,
       "dateKey": "2027-01-01",
       "updatedAt": 1798790599830,
+      "isDeleted": false
+    },
+    {
+      "id": "eb60e984-4c21-42ff-8e51-3f7ab6ca788d",
+      "customerId": "59cf6bc8-c10a-4a8f-82c8-d6aad19fa157",
+      "type": "JAMA",
+      "amountPaise": 6000,
+      "description": "",
+      "timestamp": 1798800487387,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798800489907,
       "isDeleted": false
     },
     {
