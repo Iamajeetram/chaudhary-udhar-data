@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798794116360,
+  "lastUpdatedAt": 1798795450162,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -22,6 +22,16 @@
       "note": "",
       "createdAt": 1798718321002,
       "updatedAt": 1798718321002,
+      "isDeleted": false
+    },
+    {
+      "id": "7037741d-2636-4711-aa72-9967fe5c8c0b",
+      "name": "Kabadi Kam Bal Wale",
+      "phone": "5659464558",
+      "address": "",
+      "note": "",
+      "createdAt": 1798795447680,
+      "updatedAt": 1798795447680,
       "isDeleted": false
     },
     {
