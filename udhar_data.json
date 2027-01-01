@@ -2,8 +2,18 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798805395047,
+  "lastUpdatedAt": 1798805414687,
   "customers": [
+    {
+      "id": "362b99f1-4075-467c-9a2c-d08efd57175d",
+      "name": "Chaksu Plot",
+      "phone": "2536457897",
+      "address": "",
+      "note": "",
+      "createdAt": 1798805412711,
+      "updatedAt": 1798805412711,
+      "isDeleted": false
+    },
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
       "name": "Nai Samne",
