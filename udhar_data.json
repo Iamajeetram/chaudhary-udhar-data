@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798805382823,
+  "lastUpdatedAt": 1798805395047,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -407,6 +407,17 @@
       "timestamp": 1798790585957,
       "dateKey": "2027-01-01",
       "updatedAt": 1798790599830,
+      "isDeleted": false
+    },
+    {
+      "id": "e467af47-80af-493e-b4a7-e817ab31ab0b",
+      "customerId": "cec11769-ac27-451d-a136-02f306b61111",
+      "type": "UDHAR",
+      "amountPaise": 7500,
+      "description": "Munnaka",
+      "timestamp": 1798805382056,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798805393111,
       "isDeleted": false
     },
     {
