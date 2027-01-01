@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798795450162,
+  "lastUpdatedAt": 1798795458368,
   "customers": [
     {
       "id": "3f3c0c33-60cd-4b3f-bfe4-1082b615fc4d",
@@ -332,6 +332,17 @@
       "timestamp": 1798714904528,
       "dateKey": "2026-12-31",
       "updatedAt": 1798714925998,
+      "isDeleted": false
+    },
+    {
+      "id": "d106a426-eaca-4b39-9914-18ce3b169ad9",
+      "customerId": "7037741d-2636-4711-aa72-9967fe5c8c0b",
+      "type": "UDHAR",
+      "amountPaise": 500,
+      "description": "Tansen",
+      "timestamp": 1798795449548,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798795456333,
       "isDeleted": false
     },
     {
