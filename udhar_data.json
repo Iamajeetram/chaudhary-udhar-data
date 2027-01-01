@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "shopName": "Chaudhary Enterprises",
   "ownerPhone": "7878025556",
-  "lastUpdatedAt": 1798805414687,
+  "lastUpdatedAt": 1798805433561,
   "customers": [
     {
       "id": "362b99f1-4075-467c-9a2c-d08efd57175d",
@@ -461,6 +461,17 @@
       "timestamp": 1798715174011,
       "dateKey": "2026-12-31",
       "updatedAt": 1798715184978,
+      "isDeleted": false
+    },
+    {
+      "id": "f62dadad-6aa5-47ea-8d09-df0425d3c8bc",
+      "customerId": "362b99f1-4075-467c-9a2c-d08efd57175d",
+      "type": "UDHAR",
+      "amountPaise": 30000,
+      "description": "Shakkar 5 kg",
+      "timestamp": 1798805414869,
+      "dateKey": "2027-01-01",
+      "updatedAt": 1798805431576,
       "isDeleted": false
     }
   ]
